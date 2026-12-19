@@ -1,0 +1,6 @@
+{
+  "name": "PANELVERSE",
+  "description": "A modern dark-first digital reading platform for discovering, bookmarking, organizing, and reading Webtoons, Manhwa, Manga, and Manhua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
